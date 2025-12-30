@@ -43,7 +43,7 @@ const calculateTimeLeft = (target: Date): TimeLeft => {
 
 export default function Home() {
   const targetDate = useMemo(
-    () => new Date("2026-01-24T00:00:00+05:30"),
+    () => new Date("2026-01-22T00:00:00+05:30"),
     []
   );
 
@@ -85,7 +85,7 @@ export default function Home() {
               </div>
 
               <div className="space-y-8">
-                <h1 className="text-[45px] font-semibold leading-tight text-[#0652C9] sm:text-[64px] sm:leading-[1.05]">
+                <h1 className="text-[45px] -mt-10 font-semibold leading-tight text-[#0652C9] sm:text-[64px] sm:leading-[1.05]">
                   Coming Soon
                 </h1>
                 <div className="grid grid-cols-2 gap-5 sm:grid-cols-4 sm:gap-6">
