@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import carepractCover from "./assets/carepract-cover.png";
-import carepractLogo from "./assets/carepract-logo.png";
+import newCover from "./assets/new-cover.png";
 import { COUNTRY_NAMES } from "./components/countries";
 
 type TimeLeft = {
@@ -49,7 +49,7 @@ const calculateTimeLeft = (target: Date): TimeLeft => {
 
 export default function Home() {
   const targetDate = useMemo(
-    () => new Date("2026-01-22T00:00:00+05:30"),
+    () => new Date("2026-03-12T00:00:00+05:30"),
     []
   );
 
@@ -127,7 +127,7 @@ export default function Home() {
             <div className="mx-auto flex w-full max-w-[520px] flex-1 flex-col items-center gap-12 text-center sm:items-start sm:text-left lg:gap-14">
               <div className="flex w-full flex-col items-center space-y-4 sm:items-start">
                 <Image
-                  src={carepractLogo}
+                  src={newCover}
                   alt="CarePract logo"
                   className="h-[64px] w-auto mx-auto sm:mx-0"
                   priority
@@ -325,7 +325,7 @@ export default function Home() {
                       href="tel:+919876543210"
                       className="text-[15px] text-[#0a54d8] underline-offset-4 hover:underline sm:text-[16px]"
                     >
-                      +91 98765 43210
+                      +91 90030 69537
                     </a>
                   </div>
                 </div>
